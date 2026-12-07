@@ -48,8 +48,8 @@ shasum -a 256 -c dist/SHA256SUMS.txt
 ```
 
 ```text
-d9aa7626a3409cc64948edeb113f0d3d1fe89cc7ba7c8408fda9d7a94b66bf67  TapKey-1.0.0-arm64.dmg
-22bc794e15896c645e26b2d8cd91f21ca5a089c1f93ffdd9aac8ff7261878fea  TapKey-1.0.0-arm64.pkg
+4b7abb554e44bf54c5bceb16220318ae167e1a110596a5ef30d77b57200b6ef2  TapKey-1.0.0-arm64.dmg
+4bd9ba84273eb58d0469dcd38968899eaac3bfa53d1a3b9e9abb477dadd2cd28  TapKey-1.0.0-arm64.pkg
 ```
 
 </details>
