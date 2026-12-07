@@ -40,7 +40,9 @@ final class YubiKeyOATHManager: NSObject, ObservableObject {
 
     override init() {
         super.init()
-        startSlotMonitoring()
+        if !CommandLine.arguments.contains("--demo") {
+            startSlotMonitoring()
+        }
         startTicker()
     }
 
@@ -586,6 +588,7 @@ final class YubiKeyOATHManager: NSObject, ObservableObject {
             ("Stripe", "billing@tapkey.app", "ORSXG5DJNZTQ====", 6, true),
             ("Linear", "alex@tapkey.app", "GEZDGNBVGY3TQOJQ", 6, false),
             ("Tailscale", "admin@tapkey.net", "MFZWIZLTOQ======", 8, false),
+            ("Vercel", "deploy@tapkey.app", "MZXW6YTBOI======", 6, false),
         ]
 
         let step = floor(now.timeIntervalSince1970 / 30.0)

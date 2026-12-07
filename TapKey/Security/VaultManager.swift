@@ -338,6 +338,8 @@ final class VaultManager: ObservableObject {
     // MARK: - Demo Seed (Only used when user explicitly enables Demo Mode)
 
     func populateDemoVaultIfEmpty() {
+        isDemoSession = true
+        isUnlocked = true
         let demoPrimary = KeyProfile(
             serial: "28491042",
             customName: "Primary Key",
@@ -358,14 +360,10 @@ final class VaultManager: ObservableObject {
             lastPasskeyScanAt: Date().addingTimeInterval(-86400 * 3),
             isPrimary: false
         )
-        if !keyProfiles.contains(where: { $0.serial == demoPrimary.serial }) {
-            keyProfiles.append(demoPrimary)
-        }
-        if !keyProfiles.contains(where: { $0.serial == demoBackup.serial }) {
-            keyProfiles.append(demoBackup)
-        }
+        // Always isolate Demo Mode strictly from any real user data in memory
+        keyProfiles = [demoPrimary, demoBackup]
 
-        let demoAccounts: [VaultAccount] = [
+        accounts = [
             VaultAccount(issuer: "GitHub", accountName: "alex@tapkey.app", secretBase32: "JBSWY3DPEHPK3PXP"),
             VaultAccount(issuer: "Cloudflare", accountName: "infra@tapkey.app", secretBase32: "KRUGS4ZANFZSAYJA"),
             VaultAccount(issuer: "AWS Root", accountName: "prod-us-east-1", secretBase32: "MFRGGZDFMZTWQ2LK", requireTouch: true),
@@ -378,17 +376,11 @@ final class VaultManager: ObservableObject {
             VaultAccount(issuer: "Figma", accountName: "design@tapkey.app", secretBase32: "NB2W45DFOIZA====", requireTouch: true)
         ]
 
-        for acc in demoAccounts where !accounts.contains(where: { $0.normalizedKey == acc.normalizedKey }) {
-            accounts.append(acc)
-        }
-
         let demoSnaps = FIDO2Inspector.makeDemoSnapshots()
-        if passkeySnapshots[demoSnaps.primary.keySerial] == nil {
-            passkeySnapshots[demoSnaps.primary.keySerial] = demoSnaps.primary
-        }
-        if passkeySnapshots[demoSnaps.backup.keySerial] == nil {
-            passkeySnapshots[demoSnaps.backup.keySerial] = demoSnaps.backup
-        }
+        passkeySnapshots = [
+            demoSnaps.primary.keySerial: demoSnaps.primary,
+            demoSnaps.backup.keySerial: demoSnaps.backup
+        ]
     }
 
     // MARK: - Encrypted .tapkey Backup Export / Import (Argon2id + AES-256-GCM)

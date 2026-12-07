@@ -14,7 +14,19 @@
   <img src="https://img.shields.io/badge/Swift-5.9%2B-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift 5.9+" />
   <img src="https://img.shields.io/badge/Architecture-Apple%20Silicon%20(arm64)-34D399?style=flat-square" alt="Apple Silicon" />
   <img src="https://img.shields.io/badge/License-MIT-FBBF24?style=flat-square" alt="MIT License" />
+  <a href="https://sukharenko.com/projects/tapkey"><img src="https://img.shields.io/badge/Project%20Page-sukharenko.com-0F172A?style=flat-square" alt="Project Page on sukharenko.com" /></a>
 </p>
+
+<p align="center">
+  <img src="assets/screenshot-authenticator.png" width="880" alt="TapKey Authenticator — Demo Mode Preview" />
+</p>
+
+<details>
+<summary><strong>More screenshots (Passkeys Audit — Demo Mode)</strong></summary>
+<p align="center">
+  <img src="assets/screenshot-passkeys.png" width="880" alt="TapKey Passkeys Audit — Demo Mode Preview" />
+</p>
+</details>
 
 ---
 
@@ -115,6 +127,7 @@ This builds the `Release` binary, embeds `libfido2`, `libcbor`, and `libcrypto` 
 
 ---
 
-## License
+## Project Page & License
 
-Released under the [MIT License](LICENSE).
+- Case study & project overview: [**sukharenko.com/projects/tapkey**](https://sukharenko.com/projects/tapkey)
+- Released under the [MIT License](LICENSE).

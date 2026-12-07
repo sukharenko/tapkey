@@ -54,8 +54,18 @@ final class TapKeyAppState: ObservableObject {
             self?.toggleQuickAccess()
         }
 
-        // Clean up any leftover demo entries from previous sessions when starting in real hardware mode
-        if !oathManager.demoModeEnabled {
+        // Optional `--demo` CLI flag for clean privacy-safe screenshots / evaluation
+        let args = CommandLine.arguments
+        if args.contains("--demo") {
+            vaultManager.isDemoSession = true
+            vaultManager.populateDemoVaultIfEmpty()
+            oathManager.demoModeEnabled = true
+            if let idx = args.firstIndex(of: "--section"), idx + 1 < args.count,
+               let sec = SidebarSection(rawValue: args[idx + 1]) {
+                selectedSection = sec
+            }
+        } else if !oathManager.demoModeEnabled {
+            // Clean up any leftover demo entries from previous sessions when starting in real hardware mode
             vaultManager.purgeDemoData()
         }
 
