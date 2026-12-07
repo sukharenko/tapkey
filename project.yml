@@ -1,0 +1,102 @@
+name: TapKey
+options:
+  bundleIdPrefix: com.sukharenko
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+  defaultConfig: Debug
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_HARDENED_RUNTIME: NO
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGNING_ALLOWED: YES
+    CODE_SIGN_STYLE: Manual
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    GENERATE_INFOPLIST_FILE: NO
+
+targets:
+  TapKey:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: TapKey
+        excludes:
+          - "**/.DS_Store"
+    settings:
+      base:
+        PRODUCT_NAME: TapKey
+        PRODUCT_BUNDLE_IDENTIFIER: com.sukharenko.tapkey
+        INFOPLIST_FILE: TapKey/Info.plist
+        CODE_SIGN_ENTITLEMENTS: TapKey/TapKey.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_OBJC_BRIDGING_HEADER: TapKey/TapKey-Bridging-Header.h
+        ENABLE_APP_SANDBOX: NO
+        COMBINE_HIDPI_IMAGES: YES
+        HEADER_SEARCH_PATHS:
+          - "$(inherited)"
+          - "/opt/homebrew/opt/libfido2/include"
+          - "/opt/homebrew/opt/openssl@3/include"
+        LIBRARY_SEARCH_PATHS:
+          - "$(inherited)"
+          - "/opt/homebrew/opt/libfido2/lib"
+          - "/opt/homebrew/opt/openssl@3/lib"
+          - "/opt/homebrew/opt/libcbor/lib"
+        OTHER_LDFLAGS:
+          - "$(inherited)"
+          - "-lfido2"
+          - "-lcrypto"
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../Frameworks"
+          - "/opt/homebrew/opt/libfido2/lib"
+          - "/opt/homebrew/opt/openssl@3/lib"
+          - "/opt/homebrew/opt/libcbor/lib"
+        SWIFT_STRICT_CONCURRENCY: minimal
+    dependencies:
+      - sdk: CryptoTokenKit.framework
+      - sdk: LocalAuthentication.framework
+      - sdk: Security.framework
+      - sdk: ScreenCaptureKit.framework
+      - sdk: Vision.framework
+      - sdk: Carbon.framework
+      - sdk: IOKit.framework
+      - sdk: ServiceManagement.framework
+
+  TapKeyTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: TapKeyTests
+        excludes:
+          - "**/.DS_Store"
+    dependencies:
+      - target: TapKey
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sukharenko.tapkey.tests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_STRICT_CONCURRENCY: minimal
+        HEADER_SEARCH_PATHS:
+          - "$(inherited)"
+          - "/opt/homebrew/opt/libfido2/include"
+          - "/opt/homebrew/opt/openssl@3/include"
+        LIBRARY_SEARCH_PATHS:
+          - "$(inherited)"
+          - "/opt/homebrew/opt/libfido2/lib"
+          - "/opt/homebrew/opt/openssl@3/lib"
+          - "/opt/homebrew/opt/libcbor/lib"
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@loader_path/../Frameworks"
+          - "/opt/homebrew/opt/libfido2/lib"
+          - "/opt/homebrew/opt/openssl@3/lib"
+          - "/opt/homebrew/opt/libcbor/lib"

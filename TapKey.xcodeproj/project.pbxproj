@@ -1,0 +1,719 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00A7842F517AB78EDA7F0E30 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 39A2CF77FF1AB7463E8D8E3E /* ServiceManagement.framework */; };
+		14B48E2195EE61D16E73607C /* LiquidGlassHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BF0EB3945EDDC400BCEB1A3 /* LiquidGlassHelpers.swift */; };
+		1704E328742D361BF481353E /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 610AA054D0D4B79E7359F854 /* Vision.framework */; };
+		21F300F6EF81023077367BE7 /* EditOATHAccountSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1E77EF649721217DD5386DC /* EditOATHAccountSheet.swift */; };
+		2F939E8DE6A22E3A7590CBF5 /* TapKeyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C6E283DD0667D8FEBED65D /* TapKeyModels.swift */; };
+		3FF84A1415F6A5398908919F /* VaultManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2D1D88ABFF4D62417F7710 /* VaultManager.swift */; };
+		4514D8CEC72385DF3DD292D1 /* YubiKeyOATHManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6703C3CE37AB1BCD30404675 /* YubiKeyOATHManager.swift */; };
+		46CA37C3C735763E7E127A8C /* MenuBarPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5924F4BE723F895653498FD /* MenuBarPopoverView.swift */; };
+		46F4F3B4A43EA1DF0B87D1DD /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AFDDD7FDE44EE12645F8210 /* KeychainService.swift */; };
+		511E855F59CAD42C6F833E9E /* TapKeyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 447437EF54FD3C7B7F4C4037 /* TapKeyApp.swift */; };
+		514356F5DF26ABC1A56788F9 /* TLVParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2785EA8CFDCFF754A1C7266C /* TLVParser.swift */; };
+		53D606F8268CA94BD5CD958E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9587031A56A56C2F60292A4E /* SettingsView.swift */; };
+		5B6CEB9CC4BA068DC4FFD9CF /* CryptoTokenKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C25AEBD6261FB3BB489EE156 /* CryptoTokenKit.framework */; };
+		6086DB430819EA5F27FCF5BF /* TapKeyAppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 101086B29CF14F66D015AE47 /* TapKeyAppState.swift */; };
+		60B5A0E5EFEC1CDFF741DD10 /* ScreenCaptureKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BEBBC71DAF7A44DF3DE80235 /* ScreenCaptureKit.framework */; };
+		62071F1ECAED66DE0E0C00D5 /* FIDO2Inspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DD37941900895BE4FBB7314 /* FIDO2Inspector.swift */; };
+		66048B54C407F338569D0292 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8FB48DC02EED1BD87CE6CA64 /* Assets.xcassets */; };
+		6C63578BBFB1EB766AA7A4F9 /* LocalAuthentication.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A85FD8A760ADF93DDC0E437 /* LocalAuthentication.framework */; };
+		6E2D46150ACDF29EAABB723B /* AuthenticatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89EDD5EF7FEDAE0C7E0AAC6D /* AuthenticatorView.swift */; };
+		75150513E0FA2316D365743E /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC4D16490E20C2D281ADCA78 /* MainWindowView.swift */; };
+		7DCA439D0E94D16A7BA7A5EE /* SystemServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF660F42B0212BF9C7F507B0 /* SystemServices.swift */; };
+		81C43D52699D7DEDA0B3705D /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1CAF8A0419417E01843D7B19 /* Security.framework */; };
+		8D43F92C74B6E79FCEABD961 /* TapKeyCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C3CC4D403D41A9A7A1518F /* TapKeyCoreTests.swift */; };
+		9ED23BA7936B3E498B4450DE /* YKOATHProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0E085A16268D44AC4A54FE /* YKOATHProtocol.swift */; };
+		AEFDE92FAE3C0368E5D00E0F /* QRScreenScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3C547CA59474E5929226540 /* QRScreenScanner.swift */; };
+		BFF1135499DD3CE4F3C96B71 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 761B42F50614698E3787B006 /* Carbon.framework */; };
+		C1BA579EAF7EB5BAEA51979A /* Argon2id.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05566090B77F1906247C4AD0 /* Argon2id.swift */; };
+		ECA7750F51D221855F9514BF /* KeySyncView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432C6298CBDC65273E3928FB /* KeySyncView.swift */; };
+		ED772F09C3D1F258CCA45D22 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3071E6C911F6766EE0C9B37D /* IOKit.framework */; };
+		F138C1AF94FFBCF8D090737F /* Base32.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FE1220F99AF8FC67123DBB0 /* Base32.swift */; };
+		F62698BE42F644E3EB6BD204 /* OTPAuthURI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 946F0117F3485997B09656E0 /* OTPAuthURI.swift */; };
+		F71CB269D5B7F4434F249F61 /* PasskeysAuditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2691A82529E1FEA1074C37E /* PasskeysAuditView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0E80809A042C04105621DF3D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8F5AB61BC9FC2CD63F005E91 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AB28D968CB516775CCCA02E9;
+			remoteInfo = TapKey;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05566090B77F1906247C4AD0 /* Argon2id.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Argon2id.swift; sourceTree = "<group>"; };
+		101086B29CF14F66D015AE47 /* TapKeyAppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapKeyAppState.swift; sourceTree = "<group>"; };
+		111D44EE01AA29BC64079CB0 /* TapKey.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TapKey.entitlements; sourceTree = "<group>"; };
+		1BF0EB3945EDDC400BCEB1A3 /* LiquidGlassHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidGlassHelpers.swift; sourceTree = "<group>"; };
+		1CAF8A0419417E01843D7B19 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		21797B37AA5234A12401D48A /* TapKey-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "TapKey-Bridging-Header.h"; sourceTree = "<group>"; };
+		25B115BB8D4416E46AB8F388 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2785EA8CFDCFF754A1C7266C /* TLVParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TLVParser.swift; sourceTree = "<group>"; };
+		2A85FD8A760ADF93DDC0E437 /* LocalAuthentication.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LocalAuthentication.framework; path = System/Library/Frameworks/LocalAuthentication.framework; sourceTree = SDKROOT; };
+		2D178B1625948F44ED85FF31 /* TapKeyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TapKeyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E2D1D88ABFF4D62417F7710 /* VaultManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultManager.swift; sourceTree = "<group>"; };
+		3071E6C911F6766EE0C9B37D /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		39A2CF77FF1AB7463E8D8E3E /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		3DD37941900895BE4FBB7314 /* FIDO2Inspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FIDO2Inspector.swift; sourceTree = "<group>"; };
+		432C6298CBDC65273E3928FB /* KeySyncView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeySyncView.swift; sourceTree = "<group>"; };
+		447437EF54FD3C7B7F4C4037 /* TapKeyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapKeyApp.swift; sourceTree = "<group>"; };
+		4FE1220F99AF8FC67123DBB0 /* Base32.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Base32.swift; sourceTree = "<group>"; };
+		610AA054D0D4B79E7359F854 /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Vision.framework; path = System/Library/Frameworks/Vision.framework; sourceTree = SDKROOT; };
+		6703C3CE37AB1BCD30404675 /* YubiKeyOATHManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YubiKeyOATHManager.swift; sourceTree = "<group>"; };
+		6AFDDD7FDE44EE12645F8210 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		761B42F50614698E3787B006 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		89EDD5EF7FEDAE0C7E0AAC6D /* AuthenticatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticatorView.swift; sourceTree = "<group>"; };
+		8FB48DC02EED1BD87CE6CA64 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		946F0117F3485997B09656E0 /* OTPAuthURI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTPAuthURI.swift; sourceTree = "<group>"; };
+		9587031A56A56C2F60292A4E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AF0E085A16268D44AC4A54FE /* YKOATHProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKOATHProtocol.swift; sourceTree = "<group>"; };
+		B54D5FCCFE2181F5F8E87EC3 /* TapKey.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapKey.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7C3CC4D403D41A9A7A1518F /* TapKeyCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapKeyCoreTests.swift; sourceTree = "<group>"; };
+		BC4D16490E20C2D281ADCA78 /* MainWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowView.swift; sourceTree = "<group>"; };
+		BEBBC71DAF7A44DF3DE80235 /* ScreenCaptureKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ScreenCaptureKit.framework; path = System/Library/Frameworks/ScreenCaptureKit.framework; sourceTree = SDKROOT; };
+		C25AEBD6261FB3BB489EE156 /* CryptoTokenKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CryptoTokenKit.framework; path = System/Library/Frameworks/CryptoTokenKit.framework; sourceTree = SDKROOT; };
+		C3C547CA59474E5929226540 /* QRScreenScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRScreenScanner.swift; sourceTree = "<group>"; };
+		CF660F42B0212BF9C7F507B0 /* SystemServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemServices.swift; sourceTree = "<group>"; };
+		D2691A82529E1FEA1074C37E /* PasskeysAuditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasskeysAuditView.swift; sourceTree = "<group>"; };
+		F1E77EF649721217DD5386DC /* EditOATHAccountSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditOATHAccountSheet.swift; sourceTree = "<group>"; };
+		F5924F4BE723F895653498FD /* MenuBarPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarPopoverView.swift; sourceTree = "<group>"; };
+		F8C6E283DD0667D8FEBED65D /* TapKeyModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapKeyModels.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8E3ADBCCEC7A65691EEA036D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B6CEB9CC4BA068DC4FFD9CF /* CryptoTokenKit.framework in Frameworks */,
+				6C63578BBFB1EB766AA7A4F9 /* LocalAuthentication.framework in Frameworks */,
+				81C43D52699D7DEDA0B3705D /* Security.framework in Frameworks */,
+				60B5A0E5EFEC1CDFF741DD10 /* ScreenCaptureKit.framework in Frameworks */,
+				1704E328742D361BF481353E /* Vision.framework in Frameworks */,
+				BFF1135499DD3CE4F3C96B71 /* Carbon.framework in Frameworks */,
+				ED772F09C3D1F258CCA45D22 /* IOKit.framework in Frameworks */,
+				00A7842F517AB78EDA7F0E30 /* ServiceManagement.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		229CCA9AAFBFE6772A67F044 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				761B42F50614698E3787B006 /* Carbon.framework */,
+				C25AEBD6261FB3BB489EE156 /* CryptoTokenKit.framework */,
+				3071E6C911F6766EE0C9B37D /* IOKit.framework */,
+				2A85FD8A760ADF93DDC0E437 /* LocalAuthentication.framework */,
+				BEBBC71DAF7A44DF3DE80235 /* ScreenCaptureKit.framework */,
+				1CAF8A0419417E01843D7B19 /* Security.framework */,
+				39A2CF77FF1AB7463E8D8E3E /* ServiceManagement.framework */,
+				610AA054D0D4B79E7359F854 /* Vision.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		28E17F80E64ACE1A49F1B2FE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B54D5FCCFE2181F5F8E87EC3 /* TapKey.app */,
+				2D178B1625948F44ED85FF31 /* TapKeyTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2A6049B7EEE1F4B5620523BB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F8C6E283DD0667D8FEBED65D /* TapKeyModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		49AD5266567D213CAE068702 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				447437EF54FD3C7B7F4C4037 /* TapKeyApp.swift */,
+				101086B29CF14F66D015AE47 /* TapKeyAppState.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4BA3A2E0D55039A28D311CEC = {
+			isa = PBXGroup;
+			children = (
+				566E7D1787E131A3B0E3F379 /* TapKey */,
+				85821110E7F3870C8AB03DA5 /* TapKeyTests */,
+				229CCA9AAFBFE6772A67F044 /* Frameworks */,
+				28E17F80E64ACE1A49F1B2FE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		566E7D1787E131A3B0E3F379 /* TapKey */ = {
+			isa = PBXGroup;
+			children = (
+				25B115BB8D4416E46AB8F388 /* Info.plist */,
+				21797B37AA5234A12401D48A /* TapKey-Bridging-Header.h */,
+				111D44EE01AA29BC64079CB0 /* TapKey.entitlements */,
+				49AD5266567D213CAE068702 /* App */,
+				F9167FBD3F8B196880D88E7F /* Core */,
+				2A6049B7EEE1F4B5620523BB /* Models */,
+				D283A7934C18CD5E24A8ACC6 /* Resources */,
+				68AA9BACE8CA388214897D8B /* Security */,
+				76FFFFE0142595030B66EA3E /* Services */,
+				69E6F040E9027EDB28718977 /* UI */,
+			);
+			path = TapKey;
+			sourceTree = "<group>";
+		};
+		68AA9BACE8CA388214897D8B /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				05566090B77F1906247C4AD0 /* Argon2id.swift */,
+				6AFDDD7FDE44EE12645F8210 /* KeychainService.swift */,
+				2E2D1D88ABFF4D62417F7710 /* VaultManager.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		69E6F040E9027EDB28718977 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				9F81FCCB18BE6695E36A9517 /* Components */,
+				C52350D370EF56515391C5C3 /* Main */,
+				EB8223F830D94C2557DB3F05 /* MenuBar */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		76FFFFE0142595030B66EA3E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C3C547CA59474E5929226540 /* QRScreenScanner.swift */,
+				CF660F42B0212BF9C7F507B0 /* SystemServices.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		85821110E7F3870C8AB03DA5 /* TapKeyTests */ = {
+			isa = PBXGroup;
+			children = (
+				B7C3CC4D403D41A9A7A1518F /* TapKeyCoreTests.swift */,
+			);
+			path = TapKeyTests;
+			sourceTree = "<group>";
+		};
+		9F81FCCB18BE6695E36A9517 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				1BF0EB3945EDDC400BCEB1A3 /* LiquidGlassHelpers.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		C52350D370EF56515391C5C3 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				89EDD5EF7FEDAE0C7E0AAC6D /* AuthenticatorView.swift */,
+				F1E77EF649721217DD5386DC /* EditOATHAccountSheet.swift */,
+				432C6298CBDC65273E3928FB /* KeySyncView.swift */,
+				BC4D16490E20C2D281ADCA78 /* MainWindowView.swift */,
+				D2691A82529E1FEA1074C37E /* PasskeysAuditView.swift */,
+				9587031A56A56C2F60292A4E /* SettingsView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		D283A7934C18CD5E24A8ACC6 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8FB48DC02EED1BD87CE6CA64 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EB8223F830D94C2557DB3F05 /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				F5924F4BE723F895653498FD /* MenuBarPopoverView.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		F9167FBD3F8B196880D88E7F /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				4FE1220F99AF8FC67123DBB0 /* Base32.swift */,
+				3DD37941900895BE4FBB7314 /* FIDO2Inspector.swift */,
+				946F0117F3485997B09656E0 /* OTPAuthURI.swift */,
+				2785EA8CFDCFF754A1C7266C /* TLVParser.swift */,
+				AF0E085A16268D44AC4A54FE /* YKOATHProtocol.swift */,
+				6703C3CE37AB1BCD30404675 /* YubiKeyOATHManager.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AB28D968CB516775CCCA02E9 /* TapKey */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13A0D14D4D862AF96A4CAB77 /* Build configuration list for PBXNativeTarget "TapKey" */;
+			buildPhases = (
+				FC23762FEBEC53B11F707BBB /* Sources */,
+				365FC60CABF208291961AA12 /* Resources */,
+				8E3ADBCCEC7A65691EEA036D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TapKey;
+			packageProductDependencies = (
+			);
+			productName = TapKey;
+			productReference = B54D5FCCFE2181F5F8E87EC3 /* TapKey.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BBB6ABA7AA1998B98BB874D1 /* TapKeyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 72514A539FCF1D5DE785AB36 /* Build configuration list for PBXNativeTarget "TapKeyTests" */;
+			buildPhases = (
+				D0DD997F1C48C5D8CAAF667E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4A43F9073E868E44815BA0D7 /* PBXTargetDependency */,
+			);
+			name = TapKeyTests;
+			packageProductDependencies = (
+			);
+			productName = TapKeyTests;
+			productReference = 2D178B1625948F44ED85FF31 /* TapKeyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8F5AB61BC9FC2CD63F005E91 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AB28D968CB516775CCCA02E9 = {
+						ProvisioningStyle = Manual;
+					};
+					BBB6ABA7AA1998B98BB874D1 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 31CFDACC1455D50B60B0A514 /* Build configuration list for PBXProject "TapKey" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4BA3A2E0D55039A28D311CEC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 28E17F80E64ACE1A49F1B2FE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AB28D968CB516775CCCA02E9 /* TapKey */,
+				BBB6ABA7AA1998B98BB874D1 /* TapKeyTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		365FC60CABF208291961AA12 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				66048B54C407F338569D0292 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D0DD997F1C48C5D8CAAF667E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D43F92C74B6E79FCEABD961 /* TapKeyCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FC23762FEBEC53B11F707BBB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1BA579EAF7EB5BAEA51979A /* Argon2id.swift in Sources */,
+				6E2D46150ACDF29EAABB723B /* AuthenticatorView.swift in Sources */,
+				F138C1AF94FFBCF8D090737F /* Base32.swift in Sources */,
+				21F300F6EF81023077367BE7 /* EditOATHAccountSheet.swift in Sources */,
+				62071F1ECAED66DE0E0C00D5 /* FIDO2Inspector.swift in Sources */,
+				ECA7750F51D221855F9514BF /* KeySyncView.swift in Sources */,
+				46F4F3B4A43EA1DF0B87D1DD /* KeychainService.swift in Sources */,
+				14B48E2195EE61D16E73607C /* LiquidGlassHelpers.swift in Sources */,
+				75150513E0FA2316D365743E /* MainWindowView.swift in Sources */,
+				46CA37C3C735763E7E127A8C /* MenuBarPopoverView.swift in Sources */,
+				F62698BE42F644E3EB6BD204 /* OTPAuthURI.swift in Sources */,
+				F71CB269D5B7F4434F249F61 /* PasskeysAuditView.swift in Sources */,
+				AEFDE92FAE3C0368E5D00E0F /* QRScreenScanner.swift in Sources */,
+				53D606F8268CA94BD5CD958E /* SettingsView.swift in Sources */,
+				7DCA439D0E94D16A7BA7A5EE /* SystemServices.swift in Sources */,
+				514356F5DF26ABC1A56788F9 /* TLVParser.swift in Sources */,
+				511E855F59CAD42C6F833E9E /* TapKeyApp.swift in Sources */,
+				6086DB430819EA5F27FCF5BF /* TapKeyAppState.swift in Sources */,
+				2F939E8DE6A22E3A7590CBF5 /* TapKeyModels.swift in Sources */,
+				3FF84A1415F6A5398908919F /* VaultManager.swift in Sources */,
+				9ED23BA7936B3E498B4450DE /* YKOATHProtocol.swift in Sources */,
+				4514D8CEC72385DF3DD292D1 /* YubiKeyOATHManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4A43F9073E868E44815BA0D7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AB28D968CB516775CCCA02E9 /* TapKey */;
+			targetProxy = 0E80809A042C04105621DF3D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05D55C8B2F5FDC4FC176E58C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/opt/libfido2/include,
+					"/opt/homebrew/opt/openssl@3/include",
+				);
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/../Frameworks",
+					/opt/homebrew/opt/libfido2/lib,
+					"/opt/homebrew/opt/openssl@3/lib",
+					/opt/homebrew/opt/libcbor/lib,
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/opt/libfido2/lib,
+					"/opt/homebrew/opt/openssl@3/lib",
+					/opt/homebrew/opt/libcbor/lib,
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sukharenko.tapkey.tests;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TapKey.app/Contents/MacOS/TapKey";
+			};
+			name = Debug;
+		};
+		6A922D62F381B49B53A0EB8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TapKey/TapKey.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/opt/libfido2/include,
+					"/opt/homebrew/opt/openssl@3/include",
+				);
+				INFOPLIST_FILE = TapKey/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					/opt/homebrew/opt/libfido2/lib,
+					"/opt/homebrew/opt/openssl@3/lib",
+					/opt/homebrew/opt/libcbor/lib,
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/opt/libfido2/lib,
+					"/opt/homebrew/opt/openssl@3/lib",
+					/opt/homebrew/opt/libcbor/lib,
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lfido2",
+					"-lcrypto",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sukharenko.tapkey;
+				PRODUCT_NAME = TapKey;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "TapKey/TapKey-Bridging-Header.h";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+			};
+			name = Release;
+		};
+		9F4BC87F320A58A4668D35AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TapKey/TapKey.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/opt/libfido2/include,
+					"/opt/homebrew/opt/openssl@3/include",
+				);
+				INFOPLIST_FILE = TapKey/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					/opt/homebrew/opt/libfido2/lib,
+					"/opt/homebrew/opt/openssl@3/lib",
+					/opt/homebrew/opt/libcbor/lib,
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/opt/libfido2/lib,
+					"/opt/homebrew/opt/openssl@3/lib",
+					/opt/homebrew/opt/libcbor/lib,
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lfido2",
+					"-lcrypto",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sukharenko.tapkey;
+				PRODUCT_NAME = TapKey;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "TapKey/TapKey-Bridging-Header.h";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+			};
+			name = Debug;
+		};
+		AFF9594165CEBF69978CEA1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		DC8EA63F2173F17A462A8F80 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/opt/libfido2/include,
+					"/opt/homebrew/opt/openssl@3/include",
+				);
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/../Frameworks",
+					/opt/homebrew/opt/libfido2/lib,
+					"/opt/homebrew/opt/openssl@3/lib",
+					/opt/homebrew/opt/libcbor/lib,
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/opt/libfido2/lib,
+					"/opt/homebrew/opt/openssl@3/lib",
+					/opt/homebrew/opt/libcbor/lib,
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sukharenko.tapkey.tests;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TapKey.app/Contents/MacOS/TapKey";
+			};
+			name = Release;
+		};
+		F756B64BC0140450C054A56D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13A0D14D4D862AF96A4CAB77 /* Build configuration list for PBXNativeTarget "TapKey" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F4BC87F320A58A4668D35AF /* Debug */,
+				6A922D62F381B49B53A0EB8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		31CFDACC1455D50B60B0A514 /* Build configuration list for PBXProject "TapKey" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AFF9594165CEBF69978CEA1B /* Debug */,
+				F756B64BC0140450C054A56D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		72514A539FCF1D5DE785AB36 /* Build configuration list for PBXNativeTarget "TapKeyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05D55C8B2F5FDC4FC176E58C /* Debug */,
+				DC8EA63F2173F17A462A8F80 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8F5AB61BC9FC2CD63F005E91 /* Project object */;
+}
